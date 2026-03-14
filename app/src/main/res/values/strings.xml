@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">ALKE</string>
+    <string name="app_slogan">Tu dinero, siempre contigo</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_welcome">Bienvenido a ALKE</string>
+
+    <!-- Login & Signup -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="signup_title">Crear Cuenta</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="confirm_password_hint">Confirmar contraseña</string>
+    <string name="full_name_hint">Nombre completo</string>
+    <string name="phone_hint">Teléfono</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="no_account">¿No tienes cuenta? Regístrate</string>
+    <string name="have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="signup_button">Registrarse</string>
+
+    <!-- Home -->
+    <string name="home_balance">Saldo disponible</string>
+    <string name="home_cards">Mis tarjetas</string>
+    <string name="home_send">Enviar dinero</string>
+    <string name="home_request">Solicitar dinero</string>
+    <string name="home_profile">Perfil</string>
+    <string name="home_transactions">Transacciones recientes</string>
+    <string name="home_view_all">Ver todo</string>
+
+    <!-- Home Empty -->
+    <string name="home_empty_title">Comienza con ALKE</string>
+    <string name="home_empty_message">Agrega tu primera tarjeta para comenzar</string>
+    <string name="home_empty_button">Agregar tarjeta</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Mi Perfil</string>
+    <string name="profile_edit">Editar perfil</string>
+    <string name="profile_save">Guardar cambios</string>
+    <string name="profile_name">Nombre</string>
+    <string name="profile_email">Correo</string>
+    <string name="profile_phone">Teléfono</string>
+    <string name="profile_member_since">Miembro desde</string>
+
+    <!-- Send Money -->
+    <string name="send_title">Enviar dinero</string>
+    <string name="send_amount">Monto a enviar</string>
+    <string name="send_recipient">Destinatario</string>
+    <string name="send_description">Descripción (opcional)</string>
+    <string name="send_button">Enviar ahora</string>
+    <string name="send_confirm">Confirmar envío</string>
+
+    <!-- Request Money -->
+    <string name="request_title">Solicitar dinero</string>
+    <string name="request_amount">Monto a solicitar</string>
+    <string name="request_concept">Concepto</string>
+    <string name="request_from">Solicitar a</string>
+    <string name="request_button">Solicitar ahora</string>
+    <string name="request_confirm">Confirmar solicitud</string>
+
+    <!-- Messages -->
+    <string name="error_empty_fields">Por favor completa todos los campos</string>
+    <string name="error_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="error_invalid_email">Correo electrónico inválido</string>
+    <string name="success_login">Iniciando sesión...</string>
+    <string name="success_signup">Registro exitoso. Por favor inicia sesión.</string>
+    <string name="success_send">Envío realizado con éxito</string>
+    <string name="success_request">Solicitud enviada con éxito</string>
+</resources>

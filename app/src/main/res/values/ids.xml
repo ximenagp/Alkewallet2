@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- IDs para vistas -->
+    <item name="logo" type="id"/>
+    <item name="toolbar" type="id"/>
+    <item name="tabLayout" type="id"/>
+    <item name="viewPager" type="id"/>
+    <item name="etEmail" type="id"/>
+    <item name="etPassword" type="id"/>
+    <item name="etConfirmPassword" type="id"/>
+    <item name="etFullName" type="id"/>
+    <item name="etName" type="id"/>
+    <item name="etPhone" type="id"/>
+    <item name="etAmount" type="id"/>
+    <item name="etRecipient" type="id"/>
+    <item name="etDescription" type="id"/>
+    <item name="etConcept" type="id"/>
+    <item name="etFrom" type="id"/>
+    <item name="btnLogin" type="id"/>
+    <item name="btnSignup" type="id"/>
+    <item name="btnSend" type="id"/>
+    <item name="btnRequest" type="id"/>
+    <item name="btnSave" type="id"/>
+    <item name="btnAddCard" type="id"/>
+    <item name="btnViewAll" type="id"/>
+    <item name="tvBalance" type="id"/>
+    <item name="cardSendMoney" type="id"/>
+    <item name="cardRequestMoney" type="id"/>
+    <item name="cardProfile" type="id"/>
+    <item name="profile_image" type="id"/>
+</resources>
